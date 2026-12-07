@@ -203,6 +203,7 @@ public class CandidateFounderMatchingEngine {
         addIfPresent(companyTexts, candidate.industry());
         addIfPresent(companyTexts, candidate.companyDescription());
         companyEvidence.stream()
+                .filter(CompanyEvidence::eligibleForMatching)
                 .filter(evidence -> "company_product".equals(normalizeFactType(evidence.factType())))
                 .map(item -> item.value()).filter(value -> isPresent(value))
                 .forEach(companyTexts::add);
@@ -220,6 +221,7 @@ public class CandidateFounderMatchingEngine {
             founderInterests.stream().filter(fact -> categories(fact.value()).contains(category))
                     .map(fact -> founderEvidence(fact)).forEach(evidence::add);
             companyEvidence.stream()
+                    .filter(CompanyEvidence::eligibleForMatching)
                     .filter(item -> "company_product".equals(normalizeFactType(item.factType()))
                             && categories(item.value()).contains(category))
                     .map(item -> companyEvidence(item)).forEach(evidence::add);
@@ -470,6 +472,7 @@ public class CandidateFounderMatchingEngine {
     private static List<FounderProfileFact> founderFactsOfType(List<FounderProfileFact> facts,
                                                                Set<String> allowedTypes) {
         return facts.stream().filter(fact -> fact != null && isPresent(fact.value()))
+                .filter(FounderProfileFact::eligibleForMatching)
                 .filter(fact -> allowedTypes.contains(normalizeFactType(fact.factType()))).toList();
     }
 
