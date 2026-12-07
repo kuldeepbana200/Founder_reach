@@ -158,8 +158,10 @@ public class CandidateFounderMatchingEngine {
         List<FounderProfileFact> founderInterestFacts = founderFactsOfType(founderFacts, INTEREST_FACT_TYPES);
         boolean hasCompanyInformation = isPresent(candidate.industry())
                 || isPresent(candidate.companyDescription())
-                || companyEvidence.stream().anyMatch(item ->
-                        "company_product".equals(normalizeFactType(item.factType())) && isPresent(item.value()));
+                || companyEvidence.stream()
+                        .filter(CompanyEvidence::eligibleForMatching)
+                        .anyMatch(item -> "company_product".equals(normalizeFactType(item.factType()))
+                                && isPresent(item.value()));
         if (nonBlank(safeList(profile.interests())).isEmpty()
                 || (!hasCompanyInformation && founderInterestFacts.isEmpty())) {
             unavailableDimensions.add("Industry and interest alignment");
