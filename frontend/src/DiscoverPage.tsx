@@ -232,7 +232,7 @@ export default function DiscoverPage({ onBack, onProfile, onWorkspace }: Props) 
   }
 
   return (
-    <main className="min-h-screen bg-[#f4f5ef] px-5 py-8 text-[#17231e] md:px-8 md:py-10">
+    <main className="app-page min-h-screen px-5 py-8 text-[#17231e] md:px-8 md:py-10">
       <div className="mx-auto max-w-5xl">
         <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
           <button className="text-sm font-semibold text-[#46705a]" onClick={onBack}>← Back to home</button>

@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import type {
   EmailDraft,
@@ -23,7 +23,8 @@ type Props = {
   onBack: () => void;
   onProfile: () => void;
   onDiscover: () => void;
-  initialTab?: WorkspaceTab;
+  activeTab: WorkspaceTab;
+  onTabChange: (tab: WorkspaceTab) => void;
   initialFounderId?: string;
 };
 
@@ -305,9 +306,32 @@ function FounderProfileEvidence({ facts }: { facts: FounderProfileFact[] }) {
 }
 
 export default function WorkspacePage({
-  onBack, onProfile, onDiscover, initialTab = 'matches', initialFounderId,
+  onBack, onProfile, onDiscover, activeTab, onTabChange, initialFounderId,
 }: Props) {
-  const [tab, setTab] = useState<WorkspaceTab>(initialTab);
+  const tab = activeTab;
+  const workspacePanelRef = useRef<HTMLDivElement>(null);
+  const previousTabRef = useRef(tab);
+
+  useLayoutEffect(() => {
+    if (previousTabRef.current === tab) return;
+    previousTabRef.current = tab;
+    const panel = workspacePanelRef.current;
+    if (!panel || typeof panel.animate !== 'function'
+      || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const animation = panel.animate(
+      [
+        { opacity: 0, transform: 'translate3d(0, 10px, 0)' },
+        { opacity: 1, transform: 'translate3d(0, 0, 0)' },
+      ],
+      { duration: 520, easing: 'cubic-bezier(.22, 1, .36, 1)' },
+    );
+    return () => animation.cancel();
+  }, [tab]);
+
+  function selectTab(nextTab: WorkspaceTab) {
+    onTabChange(nextTab);
+  }
+
   const [requestedFounderId, setRequestedFounderId] = useState(initialFounderId ?? '');
   const [focusOutreachFounderId, setFocusOutreachFounderId] = useState('');
   const [scrollToFounderDetails, setScrollToFounderDetails] = useState(false);
@@ -528,7 +552,7 @@ export default function WorkspacePage({
 
   function openOutreachEntry(founderId: string) {
     setFocusOutreachFounderId(founderId);
-    setTab('outreach');
+    selectTab('outreach');
   }
 
   useEffect(() => { void loadTab(tab); }, [tab]);
@@ -965,7 +989,7 @@ export default function WorkspacePage({
     }
     setOpenedDraftId(target.id);
     if (draft?.id === target.id) {
-      setTab('drafts');
+      selectTab('drafts');
       return;
     }
     requestedDraftIdRef.current = target.id;
@@ -977,7 +1001,7 @@ export default function WorkspacePage({
     savedDraftSnapshotRef.current = null;
     setSelectedFounderId(target.founderId);
     setDetailLoadVersion((version) => version + 1);
-    setTab('drafts');
+    selectTab('drafts');
   }
 
   const openedDraftSummary = emailDrafts.find((item) => item.id === openedDraftId);
@@ -988,7 +1012,7 @@ export default function WorkspacePage({
       : 'Loading selected draft';
 
   return (
-    <main className="min-h-screen bg-[#f4f5ef] px-5 py-8 text-[#17231e] md:px-8 md:py-10">
+    <main className="app-page min-h-screen px-5 py-8 text-[#17231e] md:px-8 md:py-10">
       <div className="mx-auto max-w-7xl">
         <button className="mb-6 text-sm font-semibold text-[#46705a]" onClick={onBack}>← Back to home</button>
         <section className="rounded-3xl border border-[#dce5dc] bg-white p-6 shadow-sm md:p-9">
@@ -998,12 +1022,13 @@ export default function WorkspacePage({
           </div>
 
           <div className="mt-7 flex flex-wrap gap-2 border-b border-[#e5ebe5] pb-4" role="tablist" aria-label="Founder workspace">
-            {([['matches', 'Ranked matches'], ['database', `My database (${candidates.length})`], ['drafts', `Email drafts (${emailDrafts.length})`], ['outreach', `Outreach tracker (${outreach.length})`]] as [WorkspaceTab, string][]).map(([value, label]) => <button key={value} role="tab" aria-selected={tab === value} onClick={() => setTab(value)} className={`rounded-xl px-4 py-2.5 text-sm font-semibold ${tab === value ? 'bg-[#245d42] text-white' : 'border border-[#d4ded5] text-[#526158]'}`}>{label}</button>)}
+            {([['matches', 'Ranked matches'], ['database', `My database (${candidates.length})`], ['drafts', `Email drafts (${emailDrafts.length})`], ['outreach', `Outreach tracker (${outreach.length})`]] as [WorkspaceTab, string][]).map(([value, label]) => <button key={value} role="tab" aria-selected={tab === value} onClick={() => selectTab(value)} className={`workspace-tab-trigger rounded-xl px-4 py-2.5 text-sm font-semibold ${tab === value ? 'bg-[#245d42] text-white' : 'border border-[#d4ded5] text-[#526158]'}`}>{label}</button>)}
           </div>
 
           {notice && <div role="status" className="mt-5 flex items-start justify-between gap-4 rounded-xl bg-[#edf6ee] p-3 text-sm text-[#315b3e]"><span>{notice}</span><button onClick={() => setNotice('')} aria-label="Dismiss message">×</button></div>}
           {error && <p role="alert" className="mt-5 rounded-xl bg-red-50 p-4 text-sm text-red-800">{error}</p>}
 
+          <div ref={workspacePanelRef} className="workspace-tab-panel" data-workspace-tab={tab}>
           {tab === 'drafts' ? <>
             <DraftsPanel
               drafts={emailDrafts}
@@ -1090,7 +1115,7 @@ export default function WorkspacePage({
               setNotice('Outreach tracking record deleted.');
             }} onOpen={() => {
               setRequestedFounderId(item.founderId);
-              setTab('database');
+              selectTab('database');
             }} />)}</div>}
           </section> : <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(380px,.95fr)]">
             <section aria-label={tab === 'matches' ? 'Ranked matches' : 'Saved startup database'} className="min-w-0">
@@ -1169,6 +1194,7 @@ export default function WorkspacePage({
               )}
             </section>
           </div>}
+          </div>
         </section>
       </div>
     </main>

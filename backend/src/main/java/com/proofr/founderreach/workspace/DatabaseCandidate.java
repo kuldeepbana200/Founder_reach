@@ -42,25 +42,44 @@ public record DatabaseCandidate(
 
     public record FounderProfileFact(UUID sourceRecordId, String fieldName, String factType,
                                      String value, String sourceUrl, String sourceType,
-                                     OffsetDateTime observedAt) {}
+                                     OffsetDateTime observedAt, String verificationStatus,
+                                     String evidenceOrigin) {
+        public FounderProfileFact(UUID sourceRecordId, String fieldName, String factType,
+                                  String value, String sourceUrl, String sourceType,
+                                  OffsetDateTime observedAt) {
+            this(sourceRecordId, fieldName, factType, value, sourceUrl, sourceType, observedAt, null, null);
+        }
+
+        public boolean isEligibleForAutomaticUse() {
+            return EvidenceNoteParser.isAutomaticUseAllowed(verificationStatus);
+        }
+    }
 
     public record CompanyEvidence(UUID sourceRecordId, String fieldName, String sourceUrl,
                                   String sourceType, String evidenceNote,
-                                  OffsetDateTime observedAt) {
-        public String factType() {
-            return markerValue(evidenceNote, "fact_type=", "; value=");
+                                  OffsetDateTime observedAt, String factType, String value,
+                                  String verificationStatus, String evidenceOrigin) {
+        public CompanyEvidence(UUID sourceRecordId, String fieldName, String sourceUrl,
+                               String sourceType, String evidenceNote, OffsetDateTime observedAt) {
+            this(sourceRecordId, fieldName, sourceUrl, sourceType, evidenceNote, observedAt,
+                    EvidenceNoteParser.parse(evidenceNote).orElse(null));
         }
 
-        public String value() {
-            int valueStart = evidenceNote == null ? -1 : evidenceNote.indexOf("; value=");
-            return valueStart < 0 ? null : evidenceNote.substring(valueStart + "; value=".length());
+        private CompanyEvidence(UUID sourceRecordId, String fieldName, String sourceUrl,
+                                String sourceType, String evidenceNote, OffsetDateTime observedAt,
+                                EvidenceNoteParser.ParsedEvidence parsed) {
+            this(sourceRecordId, fieldName,
+                    parsed == null ? sourceUrl : EvidenceNoteParser.firstNonBlank(parsed.sourceUrl(), sourceUrl),
+                    parsed == null ? sourceType : EvidenceNoteParser.firstNonBlank(parsed.sourceType(), sourceType),
+                    evidenceNote, observedAt,
+                    parsed == null ? null : parsed.factType(),
+                    parsed == null ? null : parsed.value(),
+                    parsed == null ? null : parsed.verificationStatus(),
+                    parsed == null ? null : parsed.evidenceOrigin());
         }
 
-        private static String markerValue(String note, String startMarker, String endMarker) {
-            if (note == null) return null;
-            int start = note.indexOf(startMarker);
-            int end = start < 0 ? -1 : note.indexOf(endMarker, start + startMarker.length());
-            return start < 0 || end < 0 ? null : note.substring(start + startMarker.length(), end);
+        public boolean isEligibleForAutomaticUse() {
+            return EvidenceNoteParser.isAutomaticUseAllowed(verificationStatus);
         }
     }
 }

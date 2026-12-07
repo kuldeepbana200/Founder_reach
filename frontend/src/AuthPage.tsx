@@ -22,6 +22,7 @@ export default function AuthPage({
   const [error, setError] = useState('');
   const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
   const [success, setSuccess] = useState('');
+  const [showPassword, setShowPassword] = useState(false);
 
   useEffect(() => {
     if (mode === 'reset') {
@@ -102,17 +103,22 @@ export default function AuthPage({
         : 'Choose a new password';
 
   return (
-    <main className="flex min-h-screen items-center justify-center bg-[#f4f5ef] px-5 py-10 text-[#17231e]">
-      <section className="w-full max-w-md rounded-3xl border border-[#dce5dc] bg-white p-6 shadow-sm md:p-8">
-        <p className="text-sm font-semibold uppercase tracking-[.16em] text-[#46705a]">FounderReach</p>
-        <h1 className="mt-3 text-3xl font-semibold tracking-tight">{title}</h1>
+    <main className="auth-page">
+      <aside className="auth-story">
+        <div className="brand-mark auth-brand"><span className="brand-symbol">F</span><span>FounderReach</span></div>
+        <div className="auth-story-copy"><p className="eyebrow">Purposeful outreach</p><h2>Build better founder conversations.</h2><p>Use your experience, source-backed founder context, and thoughtful drafts to make every introduction more relevant.</p></div>
+      </aside>
+      <section className="auth-panel">
+        <div className="auth-form-wrap">
+        <p className="auth-kicker">{mode === 'signup' ? 'New account' : mode === 'forgot' ? 'Account recovery' : mode === 'reset' ? 'Account recovery' : 'Welcome back'}</p>
+        <h1>{title}</h1>
         {error && <p role="alert" className="mt-5 rounded-xl bg-red-50 p-3 text-sm text-red-800">{error}</p>}
         {success && <p role="status" className="mt-5 rounded-xl bg-[#edf6ee] p-3 text-sm text-[#315b3e]">{success}</p>}
         <form className="mt-6 space-y-4" onSubmit={submit}>
           {mode === 'signup' && <label className="block text-sm font-semibold">Full name<input className="form-input mt-1" value={fullName} onChange={(event) => setFullName(event.target.value)} required maxLength={160} />{fieldErrors.fullName && <span className="mt-1 block text-xs font-normal text-red-800">{fieldErrors.fullName}</span>}</label>}
           {(mode === 'login' || mode === 'signup' || mode === 'forgot') && <label className="block text-sm font-semibold">Email address<input className="form-input mt-1" type="email" value={email} onChange={(event) => setEmail(event.target.value)} required maxLength={320} />{fieldErrors.email && <span className="mt-1 block text-xs font-normal text-red-800">{fieldErrors.email}</span>}</label>}
-          {(mode === 'login' || mode === 'signup' || mode === 'reset') && <label className="block text-sm font-semibold">{mode === 'reset' ? 'New password' : 'Password'}<input className="form-input mt-1" type="password" value={password} onChange={(event) => setPassword(event.target.value)} required minLength={8} maxLength={128} />{fieldErrors.password && <span className="mt-1 block text-xs font-normal text-red-800">{fieldErrors.password}</span>}</label>}
-          {(mode === 'signup' || mode === 'reset') && <label className="block text-sm font-semibold">Confirm password<input className="form-input mt-1" type="password" value={confirmPassword} onChange={(event) => setConfirmPassword(event.target.value)} required minLength={8} maxLength={128} />{fieldErrors.confirmPassword && <span className="mt-1 block text-xs font-normal text-red-800">{fieldErrors.confirmPassword}</span>}</label>}
+          {(mode === 'login' || mode === 'signup' || mode === 'reset') && <label className="block text-sm font-semibold">{mode === 'reset' ? 'New password' : 'Password'}<div className="password-field"><input className="form-input mt-1" type={showPassword ? 'text' : 'password'} value={password} onChange={(event) => setPassword(event.target.value)} required minLength={8} maxLength={128} /><button type="button" onClick={() => setShowPassword((shown) => !shown)} aria-label={showPassword ? 'Hide password' : 'Show password'}>{showPassword ? 'Hide' : 'Show'}</button></div>{fieldErrors.password && <span className="mt-1 block text-xs font-normal text-red-800">{fieldErrors.password}</span>}</label>}
+          {(mode === 'signup' || mode === 'reset') && <label className="block text-sm font-semibold">Confirm password<input className="form-input mt-1" type={showPassword ? 'text' : 'password'} value={confirmPassword} onChange={(event) => setConfirmPassword(event.target.value)} required minLength={8} maxLength={128} />{fieldErrors.confirmPassword && <span className="mt-1 block text-xs font-normal text-red-800">{fieldErrors.confirmPassword}</span>}</label>}
           <button disabled={busy} className="w-full rounded-xl bg-[#245d42] px-4 py-3 font-semibold text-white disabled:opacity-60">
             {busy ? 'Please wait…' : mode === 'login' ? 'Log in' : mode === 'signup' ? 'Create account' : mode === 'forgot' ? 'Send reset link' : 'Reset password'}
           </button>
@@ -123,6 +129,7 @@ export default function AuthPage({
           {mode === 'login' && <button onClick={() => onMode('signup')}>Create account</button>}
           {(mode === 'signup' || mode === 'forgot') && <button onClick={() => onMode('login')}>Log in</button>}
           {mode === 'reset' && success && <button onClick={() => onMode('login')}>Go to login</button>}
+        </div>
         </div>
       </section>
     </main>

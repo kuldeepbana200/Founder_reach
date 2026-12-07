@@ -1,4 +1,5 @@
 import type { MatchAssessment } from './types';
+import type { CSSProperties } from 'react';
 import { safeExternalUrl } from './safeUrl';
 
 type Props = {
@@ -14,6 +15,9 @@ export default function MatchBreakdown({ assessment, rank, showProfileGaps = fal
     <div className="flex flex-wrap items-center justify-between gap-2">
       <p className="font-semibold text-[#294f39]">Rank #{rank} · {assessment.categoryLabel}</p>
       <p className="font-semibold">{assessment.score}/100</p>
+    </div>
+    <div className="match-score-track" aria-label={`Match score ${assessment.score} out of 100`}>
+      <span className="match-score-fill" style={{ '--match-score': `${assessment.score}%` } as CSSProperties}></span>
     </div>
     <p className="mt-1 text-xs text-[#647168]">
       Evidence coverage: {assessment.evidenceCoverage.availableDimensions}/{assessment.evidenceCoverage.totalDimensions} scoring dimensions have enough data to assess.

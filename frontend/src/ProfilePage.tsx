@@ -646,7 +646,7 @@ export default function ProfilePage({ initialProfile, loading, loadError, onRetr
   const visibleResumeMessage = parseWarning || resumeMessage || resume?.parseMessage;
 
   return (
-    <main className="min-h-screen bg-[#f4f5ef] px-5 py-8 text-[#17231e] md:px-8 md:py-10">
+    <main className="app-page min-h-screen px-5 py-8 text-[#17231e] md:px-8 md:py-10">
       <div className="mx-auto max-w-4xl">
         <button className="mb-6 text-sm font-semibold text-[#46705a]" type="button" onClick={onBack}>← Back to home</button>
         <section className="rounded-3xl border border-[#dce5dc] bg-white p-6 shadow-sm md:p-10">
