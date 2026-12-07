@@ -288,7 +288,8 @@ public class CandidateDatabaseService {
                 SELECT id, field_name, source_url, source_kind, evidence_note, observed_at
                 FROM source_record
                 WHERE founder_id = ? AND startup_id IS NULL
-                  AND left(field_name, 13) = 'curated_fact_'
+                  AND (left(field_name, 13) = 'curated_fact_'
+                       OR left(field_name, 12) = 'master_fact_')
                 ORDER BY observed_at DESC, field_name
                 """, (rs, row) -> new DatabaseCandidate.SourceRecord(
                 rs.getObject("id", UUID.class), rs.getString("field_name"),
@@ -300,32 +301,17 @@ public class CandidateDatabaseService {
 
     private static DatabaseCandidate.FounderProfileFact parseFounderProfileFact(
             DatabaseCandidate.SourceRecord source) {
-        String evidence = source.evidenceNote();
-        if (evidence == null) {
-            throw new IllegalStateException("Founder profile evidence is missing for source record "
-                    + source.id() + ".");
-        }
-        String factTypeMarker = "fact_type=";
-        String valueMarker = "; value=";
-        int factTypeStart = evidence.indexOf(factTypeMarker);
-        int valueStart = factTypeStart < 0 ? -1
-                : evidence.indexOf(valueMarker, factTypeStart + factTypeMarker.length());
-        if (factTypeStart < 0 || valueStart < 0) {
-            throw new IllegalStateException("Could not parse founder profile evidence for source record "
-                    + source.id() + ".");
-        }
-
-        int factTypeValueStart = factTypeStart + factTypeMarker.length();
-        String factType = evidence.substring(factTypeValueStart, valueStart);
-        String value = evidence.substring(valueStart + valueMarker.length());
-        if (factType.isBlank() || value.isBlank()
+        FounderEvidenceNoteParser.Parsed parsed =
+                FounderEvidenceNoteParser.parse(source.evidenceNote(), source.sourceKind());
+        if (!parsed.isFact()
                 || source.sourceUrl() == null || source.sourceUrl().isBlank()
-                || source.sourceKind() == null || source.sourceKind().isBlank()) {
+                || parsed.sourceType() == null || parsed.sourceType().isBlank()) {
             throw new IllegalStateException("Founder profile evidence is incomplete for source record "
                     + source.id() + ".");
         }
         return new DatabaseCandidate.FounderProfileFact(source.id(), source.fieldName(),
-                factType, value, source.sourceUrl(), source.sourceKind(), source.observedAt());
+                parsed.factType(), parsed.value(), source.sourceUrl(), parsed.sourceType(),
+                source.observedAt(), parsed.verificationStatus(), parsed.evidenceOrigin());
     }
 
     private static DatabaseCandidate map(java.sql.ResultSet rs) throws java.sql.SQLException {
