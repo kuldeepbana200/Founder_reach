@@ -1,0 +1,2261 @@
+{
+  "dataset_name": "FounderReach Indian Startup Candidate Seed",
+  "dataset_version": "1.0.0",
+  "generated_on": "2026-12-06",
+  "record_count": 67,
+  "purpose": "A source-attributed candidate list of India-origin startups and scale-ups for founder discovery and matching.",
+  "important_data_quality_note": "This is a curated candidate database seed, not a fully verified founder-contact database. Each record retains one or more source URLs. Records with official/company or investor sources are noted individually; other founder attributions remain secondary-source candidates. Do not mark all founders verified automatically. All contact emails are blank and email status is NOT_RESEARCHED.",
+  "sources": {
+    "startup_talk_india": "https://startup.talk/india/",
+    "digital_vidya_startup_list": "https://www.digitalvidya.com/blog/top-startups-in-india/",
+    "idfc_first_hurun_2025": "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025",
+    "idfc_first_hurun_2024": "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2024",
+    "startup_originals_company_directory": "https://startuporiginals.in/companies",
+    "agritech_companies_reference": "https://www.businessoutreach.in/agritech-companies-in-india/",
+    "chargebee_accel_founder_list": "https://www.accel.com/companies/chargebee",
+    "chargebee_inc42_people": "https://inc42.com/company/chargebee/people/",
+    "pharmeasy_moneycontrol_founder_reporting": "https://www.moneycontrol.com/news/business/startup/pharmeasy-co-founders-dharmil-sheth-dhaval-shah-harsh-parekh-and-hardik-dedhia-to-leave-troubled-startup-12914480.html",
+    "sarvam_official_about": "https://www.sarvam.ai/about-us",
+    "skyroot_official_about": "https://www.skyroot.in/about-skyroot",
+    "pixxel_aditya_birla_ventures_portfolio": "https://www.adityabirlaventures.com/portfolio/pixxel/"
+  },
+  "records": [
+    {
+      "record_id": "INSTART001",
+      "company_name": "Flipkart",
+      "sector": "E-commerce",
+      "website_url": "https://www.flipkart.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Sachin Bansal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Binny Bansal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2024"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2024"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART002",
+      "company_name": "Zomato (Eternal Ltd.)",
+      "sector": "Food delivery / consumer internet",
+      "website_url": "https://www.zomato.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Deepinder Goyal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Pankaj Chaddah",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Zomato is the consumer brand under Eternal Ltd.; keep brand and legal parent distinct. Confirm whether the user-facing company record should be Zomato, Eternal Ltd., or both with an alias relationship."
+    },
+    {
+      "record_id": "INSTART003",
+      "company_name": "Swiggy",
+      "sector": "Food delivery / quick commerce",
+      "website_url": "https://www.swiggy.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Sriharsha Majety",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Nandan Reddy",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Rahul Jaimini",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/swiggy",
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART004",
+      "company_name": "Paytm",
+      "sector": "Fintech / digital payments",
+      "website_url": "https://paytm.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Vijay Shekhar Sharma",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART005",
+      "company_name": "PhonePe",
+      "sector": "Fintech / digital payments",
+      "website_url": "https://www.phonepe.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Sameer Nigam",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Rahul Chari",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Burzin Engineer",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART006",
+      "company_name": "Zerodha",
+      "sector": "Fintech / brokerage",
+      "website_url": "https://zerodha.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Nithin Kamath",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Nikhil Kamath",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/zerodha",
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART007",
+      "company_name": "Razorpay",
+      "sector": "Fintech / payments infrastructure",
+      "website_url": "https://razorpay.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Harshil Mathur",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Shashank Kumar",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/razorpay-2",
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART008",
+      "company_name": "CRED",
+      "sector": "Fintech / consumer credit",
+      "website_url": "https://cred.club",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Kunal Shah",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART009",
+      "company_name": "Nykaa",
+      "sector": "E-commerce / beauty",
+      "website_url": "https://www.nykaa.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Falguni Nayar",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Adwaita Nayar",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Adwaita Nayar is included as co-founder based on the 2025 IDFC FIRST–Hurun listing; verify role scope against primary sources."
+    },
+    {
+      "record_id": "INSTART010",
+      "company_name": "Policybazaar",
+      "sector": "Insurtech / fintech",
+      "website_url": "https://www.policybazaar.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Yashish Dahiya",
+          "role": "Founder/co-founder (candidate attribution; verify)"
+        },
+        {
+          "name": "Alok Bansal",
+          "role": "Founder/co-founder (candidate attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "The IDFC FIRST–Hurun 2025 listing identifies Yashish Dahiya and Alok Bansal. A secondary startup directory also names Avaneesh Nirjar; omitted pending stronger evidence."
+    },
+    {
+      "record_id": "INSTART011",
+      "company_name": "OYO",
+      "sector": "Travel / hospitality",
+      "website_url": "https://www.oyorooms.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Ritesh Agarwal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART012",
+      "company_name": "Ola Electric",
+      "sector": "Electric mobility",
+      "website_url": "https://www.olaelectric.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Bhavish Aggarwal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART013",
+      "company_name": "Meesho",
+      "sector": "E-commerce / social commerce",
+      "website_url": "https://www.meesho.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Vidit Aatrey",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Sanjeev Barnwal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART014",
+      "company_name": "Lenskart",
+      "sector": "E-commerce / eyewear",
+      "website_url": "https://www.lenskart.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Peyush Bansal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Amit Chaudhary",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Neha Bansal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Sumeet Kapahi",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART015",
+      "company_name": "Dream11",
+      "sector": "Gaming / fantasy sports",
+      "website_url": "https://www.dream11.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Harsh Jain",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Bhavit Sheth",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2024"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "idfc_hurun_2024"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART016",
+      "company_name": "Freshworks",
+      "sector": "SaaS / business software",
+      "website_url": "https://www.freshworks.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Girish Mathrubootham",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Shan Krishnasamy",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART017",
+      "company_name": "Zoho",
+      "sector": "SaaS / business software",
+      "website_url": "https://www.zoho.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Sridhar Vembu",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Tony Thomas",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART018",
+      "company_name": "Groww",
+      "sector": "Fintech / investing",
+      "website_url": "https://groww.in",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Lalit Keshre",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Harsh Jain",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Neeraj Singh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ishan Bansal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART019",
+      "company_name": "PhysicsWallah",
+      "sector": "Edtech",
+      "website_url": "https://www.pw.live",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Alakh Pandey",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Prateek Maheshwari",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART020",
+      "company_name": "Zepto",
+      "sector": "Quick commerce",
+      "website_url": "https://www.zepto.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Aadit Palicha",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Kaivalya Vohra",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/zepto",
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART021",
+      "company_name": "boAt",
+      "sector": "Consumer electronics",
+      "website_url": "https://www.boat-lifestyle.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Aman Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Sameer Mehta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART022",
+      "company_name": "Mamaearth (Honasa Consumer)",
+      "sector": "Consumer / personal care",
+      "website_url": "https://mamaearth.in",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Varun Alagh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ghazal Alagh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART023",
+      "company_name": "Delhivery",
+      "sector": "Logistics / supply chain",
+      "website_url": "https://www.delhivery.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Sahil Barua",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Mohit Tandon",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Bhavesh Manglani",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Suraj Saharan",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Kapil Bharati",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART024",
+      "company_name": "Urban Company",
+      "sector": "Consumer services / home services",
+      "website_url": "https://www.urbancompany.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Abhiraj Singh Bhal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Varun Khaitan",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Raghav Chandra",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART025",
+      "company_name": "FirstCry",
+      "sector": "E-commerce / baby and kids",
+      "website_url": "https://www.firstcry.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Supam Maheshwari",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Amitava Saha",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART026",
+      "company_name": "MakeMyTrip",
+      "sector": "Travel technology",
+      "website_url": "https://www.makemytrip.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Deep Kalra",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Rajesh Magow",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Keyur Joshi",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART027",
+      "company_name": "InMobi",
+      "sector": "Adtech / mobile advertising",
+      "website_url": "https://www.inmobi.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Naveen Tewari",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Mohit Saxena",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Amit Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART028",
+      "company_name": "Glance",
+      "sector": "Consumer internet / content platform",
+      "website_url": "https://glance.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Naveen Tewari",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Piyush Shah",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Abhay Singhal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Glance was incubated/created within InMobi; verify entity boundaries and founder attribution."
+    },
+    {
+      "record_id": "INSTART029",
+      "company_name": "ShareChat",
+      "sector": "Social media / consumer internet",
+      "website_url": "https://sharechat.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Ankush Sachdeva",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Bhanu Pratap Singh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Farid Ahsan",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART030",
+      "company_name": "Unacademy",
+      "sector": "Edtech",
+      "website_url": "https://unacademy.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Gaurav Munjal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Roman Saini",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Hemesh Singh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART031",
+      "company_name": "upGrad",
+      "sector": "Edtech / higher education",
+      "website_url": "https://upgrad.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Ronnie Screwvala",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Mayank Kumar",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Phalgun Kompalli",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART032",
+      "company_name": "Udaan",
+      "sector": "B2B commerce / supply chain",
+      "website_url": "https://udaan.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Sujeet Kumar",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Amod Malviya",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Vaibhav Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART033",
+      "company_name": "Infra.Market",
+      "sector": "B2B commerce / construction materials",
+      "website_url": "https://infra.market",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Souvik Sengupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Aaditya Sharda",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART034",
+      "company_name": "OfBusiness",
+      "sector": "B2B commerce / industrial finance",
+      "website_url": "https://www.ofbusiness.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Asish Mohapatra",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ruchi Kalra",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Bhuvan Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2024"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "idfc_hurun_2024"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART035",
+      "company_name": "Zetwerk",
+      "sector": "Manufacturing / B2B marketplace",
+      "website_url": "https://www.zetwerk.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Amrit Acharya",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Srinath Ramakkrushnan",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Rahul Sharma",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART036",
+      "company_name": "Pine Labs",
+      "sector": "Fintech / merchant payments",
+      "website_url": "https://www.pinelabs.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Lokvir Kapoor",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Rajul Garg",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Tarun Upadhyay",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Founder set varies across secondary sources; verify all names and the date of each person’s founder status before publication."
+    },
+    {
+      "record_id": "INSTART037",
+      "company_name": "BharatPe",
+      "sector": "Fintech / merchant payments",
+      "website_url": "https://www.bharatpe.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Ashneer Grover",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Shashvat Nakrani",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Bhavik Koladiya",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.idfcfirst.bank.in/top-200-entrepreneurs-hurun-2025"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "idfc_hurun_2025"
+      ],
+      "founder_verification_status": "NEEDS_DISPUTE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Founder attribution has historical and public dispute complexity. Do not treat the three names as a settled legal founder list until primary/company filings and credible reporting are checked."
+    },
+    {
+      "record_id": "INSTART038",
+      "company_name": "Postman",
+      "sector": "SaaS / developer tools",
+      "website_url": "https://www.postman.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Abhinav Asthana",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ankit Sobti",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Abhijit Kane",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART039",
+      "company_name": "BrowserStack",
+      "sector": "SaaS / developer tools",
+      "website_url": "https://www.browserstack.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Ritesh Arora",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Nakul Aggarwal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/browserstack",
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART040",
+      "company_name": "Chargebee",
+      "sector": "SaaS / subscription billing",
+      "website_url": "https://www.chargebee.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Krish Subramanian",
+          "role": "Founder/co-founder (authoritative secondary-source attribution; verify)"
+        },
+        {
+          "name": "Rajaraman Santhanam",
+          "role": "Founder/co-founder (authoritative secondary-source attribution; verify)"
+        },
+        {
+          "name": "Saravanan KP",
+          "role": "Founder/co-founder (authoritative secondary-source attribution; verify)"
+        },
+        {
+          "name": "Thiyagarajan T",
+          "role": "Founder/co-founder (authoritative secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://www.accel.com/companies/chargebee",
+        "https://www.chargebee.com/company/",
+        "https://inc42.com/company/chargebee/people/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Accel and Inc42 list four historical founders; Chargebee’s current leadership page identifies three current co-founders. Keep all four as historical founder candidates and verify status/date before displaying roles."
+    },
+    {
+      "record_id": "INSTART041",
+      "company_name": "Innovaccer",
+      "sector": "Healthtech / enterprise SaaS",
+      "website_url": "https://innovaccer.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Abhinav Shashank",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Kanav Hasija",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Sandeep Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART042",
+      "company_name": "Icertis",
+      "sector": "SaaS / contract lifecycle management",
+      "website_url": "https://www.icertis.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Samir Bodas",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Monish Darda",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART043",
+      "company_name": "Darwinbox",
+      "sector": "SaaS / HR technology",
+      "website_url": "https://www.darwinbox.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Jayant Paleti",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Rohit Chennamaneni",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Chaitanya Peddi",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/darwinbox",
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART044",
+      "company_name": "Druva",
+      "sector": "SaaS / data protection",
+      "website_url": "https://www.druva.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Jaspreet Singh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Milind Borate",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ramani Kothandaraman",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART045",
+      "company_name": "Rapido",
+      "sector": "Mobility / ride-hailing",
+      "website_url": "https://www.rapido.bike",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Aravind Sanka",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Pavan Guntupalli",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "S. R. Rishikesh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART046",
+      "company_name": "BlackBuck",
+      "sector": "Logistics / freight technology",
+      "website_url": "https://www.blackbuck.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Rajesh Kumar Naidu Yabaji",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Chanakya Hridaya",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ramasubramaniam Balasubramaniam",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART047",
+      "company_name": "CarDekho",
+      "sector": "Automotive / marketplace",
+      "website_url": "https://www.cardekho.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Amit Jain",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Anurag Jain",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/cardekho",
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART048",
+      "company_name": "CARS24",
+      "sector": "Automotive / used-car marketplace",
+      "website_url": "https://www.cars24.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Vikram Chopra",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Mehul Agrawal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Gajendra Jangid",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ruchit Agarwal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/cars24",
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART049",
+      "company_name": "Spinny",
+      "sector": "Automotive / used-car marketplace",
+      "website_url": "https://www.spinny.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Niraj Singh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ramanshu Mahaur",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Mohit Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART050",
+      "company_name": "Licious",
+      "sector": "Foodtech / meat and seafood",
+      "website_url": "https://www.licious.in",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Abhay Hanjura",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Vivek Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART051",
+      "company_name": "Country Delight",
+      "sector": "Foodtech / dairy and groceries",
+      "website_url": "https://countrydelight.in",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Chakradhar Gade",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Nitin Kaushal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/beejapuri-dairy-private-limited",
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART052",
+      "company_name": "Cult.fit",
+      "sector": "Health / fitness and wellness",
+      "website_url": "https://cult.fit",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Mukesh Bansal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ankit Nagori",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/cult-fit",
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART053",
+      "company_name": "PharmEasy",
+      "sector": "Healthtech / e-pharmacy",
+      "website_url": "https://pharmeasy.in",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Dharmil Sheth",
+          "role": "Founder/co-founder (candidate attribution; verify)"
+        },
+        {
+          "name": "Dhaval Shah",
+          "role": "Founder/co-founder (candidate attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://www.moneycontrol.com/news/business/startup/pharmeasy-co-founders-dharmil-sheth-dhaval-shah-harsh-parekh-and-hardik-dedhia-to-leave-troubled-startup-12914480.html",
+        "https://startuporiginals.in/companies/pharmeasy"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Moneycontrol specifically states Dharmil Sheth and Dhaval Shah started PharmEasy. Do not automatically attribute every API Holdings/Ascent Health co-founder to PharmEasy without a source that clearly establishes that relationship."
+    },
+    {
+      "record_id": "INSTART054",
+      "company_name": "Practo",
+      "sector": "Healthtech / healthcare platform",
+      "website_url": "https://www.practo.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Shashank ND",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Abhinav Lal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART055",
+      "company_name": "Pristyn Care",
+      "sector": "Healthtech / elective care",
+      "website_url": "https://www.pristyncare.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Harsimarbir Singh",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Garima Sawhney",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Vaibhav Kapoor",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART056",
+      "company_name": "Dailyhunt",
+      "sector": "Media / news aggregation",
+      "website_url": "https://www.dailyhunt.in",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Virendra Gupta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART057",
+      "company_name": "Pocket FM",
+      "sector": "Media / audio entertainment",
+      "website_url": "https://pocketfm.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Rohan Nayak",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Prateek Dixit",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Nishanth KS",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART058",
+      "company_name": "Ather Energy",
+      "sector": "Electric mobility",
+      "website_url": "https://www.atherenergy.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Tarun Mehta",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Swapnil Jain",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/ather-energy",
+        "https://startup.talk/india/",
+        "https://www.digitalvidya.com/blog/top-startups-in-india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "digital_vidya",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART059",
+      "company_name": "Rebel Foods",
+      "sector": "Foodtech / cloud kitchens",
+      "website_url": "https://www.rebelfoods.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Jaydeep Barman",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Kallol Banerjee",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART060",
+      "company_name": "Vedantu",
+      "sector": "Edtech",
+      "website_url": "https://www.vedantu.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Vamsi Krishna",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Pulkit Jain",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Anand Prakash",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART061",
+      "company_name": "Eruditus",
+      "sector": "Edtech / executive education",
+      "website_url": "https://www.eruditus.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Ashwin Damera",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Chaitanya Kalipatnapu",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART062",
+      "company_name": "Acko",
+      "sector": "Insurtech",
+      "website_url": "https://www.acko.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Varun Dua",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ruchi Deepak",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startuporiginals.in/companies/acko",
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART063",
+      "company_name": "Go Digit",
+      "sector": "Insurtech",
+      "website_url": "https://www.godigit.com",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Kamesh Goyal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/"
+      ],
+      "founder_source_basis": [
+        "startup_talk"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART064",
+      "company_name": "Zeta",
+      "sector": "Fintech / banking infrastructure",
+      "website_url": "https://www.zeta.tech",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Bhavin Turakhia",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Ramki Gaddipati",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://startup.talk/india/",
+        "https://startuporiginals.in/companies"
+      ],
+      "founder_source_basis": [
+        "startup_talk",
+        "startup_originals"
+      ],
+      "founder_verification_status": "NEEDS_PRIMARY_SOURCE_REVIEW",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Company/founder candidate from secondary directories. Verify against official company pages, filings, or credible first-party interviews before marking verified."
+    },
+    {
+      "record_id": "INSTART065",
+      "company_name": "Skyroot Aerospace",
+      "sector": "Space technology / launch vehicles",
+      "website_url": "https://skyroot.in",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Pawan Kumar Chandana",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Naga Bharath Daka",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://www.skyroot.in/about-skyroot"
+      ],
+      "founder_source_basis": [
+        "digital_vidya"
+      ],
+      "founder_verification_status": "OFFICIAL_SOURCE_LINKED_REVIEWED",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "The company’s official About page identifies Pawan Kumar Chandana and Naga Bharath Daka as co-founders."
+    },
+    {
+      "record_id": "INSTART066",
+      "company_name": "Sarvam AI",
+      "sector": "Artificial intelligence",
+      "website_url": "https://www.sarvam.ai",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Vivek Raghavan",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Pratyush Kumar",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://www.sarvam.ai/about-us"
+      ],
+      "founder_source_basis": [
+        "digital_vidya"
+      ],
+      "founder_verification_status": "OFFICIAL_SOURCE_LINKED_REVIEWED",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "The company’s official About page explicitly identifies Dr. Vivek Raghavan and Dr. Pratyush Kumar as founders."
+    },
+    {
+      "record_id": "INSTART067",
+      "company_name": "Pixxel",
+      "sector": "Space technology / satellite data",
+      "website_url": "https://www.pixxel.space",
+      "country": "India",
+      "founders": [
+        {
+          "name": "Awais Ahmed",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        },
+        {
+          "name": "Kshitij Khandelwal",
+          "role": "Founder/co-founder (secondary-source attribution; verify)"
+        }
+      ],
+      "founder_source_urls": [
+        "https://www.adityabirlaventures.com/portfolio/pixxel/"
+      ],
+      "founder_source_basis": [
+        "additional_research_candidate"
+      ],
+      "founder_verification_status": "INVESTOR_SOURCE_LINKED_REVIEWED",
+      "contact_email": null,
+      "contact_email_type": null,
+      "contact_source_url": null,
+      "email_discovery_status": "NOT_RESEARCHED",
+      "record_status": "CANDIDATE",
+      "notes": "Aditya Birla Ventures’ portfolio page identifies Awais Ahmed and Kshitij Khandelwal as founders. Obtain an official Pixxel page or another independent source before marking fully verified."
+    }
+  ]
+}

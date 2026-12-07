@@ -1,0 +1,749 @@
+{
+  "dataset_name": "FounderReach curated founder research shortlist",
+  "version": "0.2.0",
+  "accessed_date": "2026-12-07",
+  "selected_founder_count": 17,
+  "selection_policy": [
+    "Founder identity and role must be supported by a company, founder-owned, investor, accelerator, or institutional source.",
+    "Profile facts are stored with their own evidence URL; company-sector tags are not presented as founder skills.",
+    "No inferred email patterns, guessed addresses, or MX-derived mailbox claims are stored.",
+    "Email fields remain NOT_RESEARCHED unless a professional address is visibly published by a source.",
+    "No founder outreach is permitted during the assignment; test sends must be restricted to the candidate's own email address."
+  ],
+  "data_quality_notes": [
+    "Funding stage is populated only where a source explicitly supports it; otherwise it is null.",
+    "The second Gemini file's EVD reference IDs could not be audited because the file did not include the referenced evidence records.",
+    "Personalisation hooks and founder interests from the first Gemini file were not copied unless independently supported by a traceable source.",
+    "Email research pass on 2026-12-07: added nine founder/business addresses published by founder-owned, company, government, professional, or research sources; one further address is only a third-party directory lead and must be independently verified. Generic/company contact inboxes are stored separately. Six founders have no confirmed public direct email in this research pass; no email patterns were guessed."
+  ],
+  "founders": [
+    {
+      "founder_id": "FR001",
+      "company_name": "Composio",
+      "company_domain": "composio.dev",
+      "company_website": "https://composio.dev",
+      "sector": "AI agent infrastructure / developer tools",
+      "funding_stage": "Series A",
+      "stage_source": "https://lsvp.com/company/composio/",
+      "founder_name": "Karan Vaidya",
+      "founder_role": "Co-Founder & CTO",
+      "profile_facts": [
+        {
+          "fact_type": "education",
+          "value": "IIT Bombay",
+          "source_url": "https://www.kvaidya.com/",
+          "source_type": "FOUNDER_OWNED"
+        },
+        {
+          "fact_type": "previous_employer",
+          "value": "Google",
+          "source_url": "https://www.kvaidya.com/",
+          "source_type": "FOUNDER_OWNED"
+        },
+        {
+          "fact_type": "previous_employer",
+          "value": "Rubrik",
+          "source_url": "https://www.kvaidya.com/",
+          "source_type": "FOUNDER_OWNED"
+        }
+      ],
+      "company_match_tags": [
+        "ai_agents",
+        "developer_tools",
+        "integrations",
+        "authentication",
+        "software_infrastructure"
+      ],
+      "public_email": "karan@composio.dev",
+      "email_status": "PUBLICLY_PUBLISHED_ON_FOUNDER_WEBSITE",
+      "email_source_url": "https://kvaidya.com/",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.kvaidya.com/",
+        "https://lsvp.com/company/composio/"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": "FOUNDER_OWNED_WEBSITE",
+      "email_evidence_note": "Founder-owned website names Karan Vaidya as Co-founder & CTO and publishes this email. Current website checked 2026-12-07.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR002",
+      "company_name": "Emergent",
+      "company_domain": "emergent.sh",
+      "company_website": "https://emergent.sh",
+      "sector": "AI app building / autonomous coding agents",
+      "funding_stage": "Series C",
+      "stage_source": "https://emergent.sh/about-us",
+      "founder_name": "Mukund Jha",
+      "founder_role": "Co-Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "previous_employer",
+          "value": "Google",
+          "source_url": "https://www.ycombinator.com/companies/emergent",
+          "source_type": "ACCELERATOR_PROFILE"
+        },
+        {
+          "fact_type": "previous_role",
+          "value": "Co-Founder / CTO at Dunzo",
+          "source_url": "https://www.ycombinator.com/companies/emergent",
+          "source_type": "ACCELERATOR_PROFILE"
+        },
+        {
+          "fact_type": "education",
+          "value": "Columbia Engineering",
+          "source_url": "https://www.ycombinator.com/companies/emergent",
+          "source_type": "ACCELERATOR_PROFILE"
+        }
+      ],
+      "company_match_tags": [
+        "ai_agents",
+        "full_stack_development",
+        "developer_tools",
+        "software_generation"
+      ],
+      "public_email": null,
+      "email_status": "NOT_FOUND_IN_PUBLIC_SOURCES_AFTER_RESEARCH",
+      "email_source_url": null,
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.ycombinator.com/companies/emergent",
+        "https://emergent.sh/about-us"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": null,
+      "email_evidence_note": "No exact public founder/business email found in the sources checked for this pass. Do not infer from a company email pattern.",
+      "email_currentness": "NOT_APPLICABLE"
+    },
+    {
+      "founder_id": "FR003",
+      "company_name": "SigNoz",
+      "company_domain": "signoz.io",
+      "company_website": "https://signoz.io",
+      "sector": "Open-source observability / developer tools",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Ankit Nayan",
+      "founder_role": "Co-Founder & CTO",
+      "profile_facts": [
+        {
+          "fact_type": "professional_focus",
+          "value": "Microservices and distributed systems",
+          "source_url": "https://signoz.io/about-us/",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "observability",
+        "opentelemetry",
+        "distributed_systems",
+        "microservices",
+        "developer_tools"
+      ],
+      "public_email": "ankit@signoz.io",
+      "email_status": "PUBLICLY_PUBLISHED_AS_PRIVACY_OFFICER_CONTACT",
+      "email_source_url": "https://signoz.io/legal/privacy/",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://signoz.io/about-us/"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": "COMPANY_PRIMARY_LEGAL_PAGE",
+      "email_evidence_note": "SigNoz privacy policy identifies Ankit Nayan as Privacy Officer and publishes this email; his public LinkedIn post also invites direct referrals at this address. Currentness should still be rechecked before outreach.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR004",
+      "company_name": "TrueFoundry",
+      "company_domain": "truefoundry.com",
+      "company_website": "https://www.truefoundry.com",
+      "sector": "AI infrastructure / MLOps",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Nikunj Bajaj",
+      "founder_role": "Co-Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "education",
+          "value": "M.S. in Computer Science, UC Berkeley",
+          "source_url": "https://www.truefoundry.com/about",
+          "source_type": "COMPANY_PRIMARY"
+        },
+        {
+          "fact_type": "previous_employer",
+          "value": "Facebook (machine-learning work on a conversational AI product)",
+          "source_url": "https://www.truefoundry.com/about",
+          "source_type": "COMPANY_PRIMARY"
+        },
+        {
+          "fact_type": "founding_context",
+          "value": "Founded TrueFoundry with friends from IIT Kharagpur after experience at Meta",
+          "source_url": "https://www.truefoundry.com/careers",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "ai_infrastructure",
+        "mlops",
+        "model_serving",
+        "cloud_infrastructure",
+        "developer_tools"
+      ],
+      "public_email": null,
+      "email_status": "NOT_FOUND_IN_PUBLIC_SOURCES_AFTER_RESEARCH",
+      "email_source_url": null,
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.truefoundry.com/about",
+        "https://www.truefoundry.com/careers"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": null,
+      "email_evidence_note": "No exact public founder/business email found in the sources checked for this pass. Do not infer from a company email pattern.",
+      "email_currentness": "NOT_APPLICABLE"
+    },
+    {
+      "founder_id": "FR005",
+      "company_name": "Maxim AI",
+      "company_domain": "getmaxim.ai",
+      "company_website": "https://www.getmaxim.ai",
+      "sector": "Generative AI evaluation and observability",
+      "funding_stage": "Seed",
+      "stage_source": "https://ai.elevationcapital.com/portfolio",
+      "founder_name": "Vaibhavi Gangwar",
+      "founder_role": "Co-Founder",
+      "profile_facts": [
+        {
+          "fact_type": "company_founder_identity",
+          "value": "Co-founded Maxim AI with Akshay Deo",
+          "source_url": "https://ai.elevationcapital.com/portfolio",
+          "source_type": "INVESTOR_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "ai_evaluation",
+        "ai_observability",
+        "llm_testing",
+        "developer_tools"
+      ],
+      "public_email": null,
+      "email_status": "NOT_FOUND_IN_PUBLIC_SOURCES_AFTER_RESEARCH",
+      "email_source_url": null,
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://ai.elevationcapital.com/portfolio"
+      ],
+      "review_status": "INVESTOR_SOURCE_VERIFIED",
+      "company_contact_email": "contact@getmaxim.ai",
+      "company_contact_email_source_url": "https://www.getmaxim.ai/blog/maxim-ai-november-2024-updates/",
+      "company_contact_email_status": "OFFICIAL_COMPANY_CONTACT",
+      "email_source_type": null,
+      "email_evidence_note": "No exact public founder/business email found in the sources checked for this pass. Do not infer from a company email pattern.",
+      "email_currentness": "NOT_APPLICABLE"
+    },
+    {
+      "founder_id": "FR006",
+      "company_name": "Smallest AI",
+      "company_domain": "smallest.ai",
+      "company_website": "https://smallest.ai",
+      "sector": "Voice AI / speech technology",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Sudarshan Kamath",
+      "founder_role": "Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "education",
+          "value": "IIT Guwahati",
+          "source_url": "https://www.iicspa.org/team/sudarshan-kamath",
+          "source_type": "INSTITUTIONAL_PROFILE"
+        },
+        {
+          "fact_type": "previous_employer",
+          "value": "Toppr (core team; data strategy)",
+          "source_url": "https://www.iicspa.org/team/sudarshan-kamath",
+          "source_type": "INSTITUTIONAL_PROFILE"
+        },
+        {
+          "fact_type": "previous_employer",
+          "value": "Bosch (worked on autonomous-vehicle technology)",
+          "source_url": "https://www.iicspa.org/team/sudarshan-kamath",
+          "source_type": "INSTITUTIONAL_PROFILE"
+        },
+        {
+          "fact_type": "previous_role",
+          "value": "Product manager and data scientist at Zolvit",
+          "source_url": "https://www.iicspa.org/team/sudarshan-kamath",
+          "source_type": "INSTITUTIONAL_PROFILE"
+        }
+      ],
+      "company_match_tags": [
+        "voice_ai",
+        "speech_models",
+        "real_time_inference",
+        "ai_agents"
+      ],
+      "public_email": "sudarshan@smallest.ai",
+      "email_status": "PUBLICLY_PUBLISHED_IN_COAUTHORED_RESEARCH_PAPER",
+      "email_source_url": "https://arxiv.org/abs/2604.03279",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.iicspa.org/team/sudarshan-kamath"
+      ],
+      "review_status": "INSTITUTIONAL_SOURCE_VERIFIED",
+      "email_source_type": "RESEARCH_PAPER_AUTHOR_CONTACT",
+      "email_evidence_note": "The 2026 paper lists Sudarshan Kamath as CEO of Smallest AI and publishes this work email in the author block.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR007",
+      "company_name": "Peerlist",
+      "company_domain": "peerlist.io",
+      "company_website": "https://peerlist.io",
+      "sector": "Career-tech / professional network",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Yogini Bende",
+      "founder_role": "Co-Founder & CTO",
+      "profile_facts": [
+        {
+          "fact_type": "professional_background",
+          "value": "Developer turned founder",
+          "source_url": "https://yoginibende.com/about",
+          "source_type": "FOUNDER_OWNED"
+        }
+      ],
+      "company_match_tags": [
+        "career_tech",
+        "developer_community",
+        "professional_network",
+        "hiring"
+      ],
+      "public_email": null,
+      "email_status": "NOT_FOUND_IN_PUBLIC_SOURCES_AFTER_RESEARCH",
+      "email_source_url": null,
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://peerlist.io/company/peerlist/people",
+        "https://yoginibende.com/about"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": null,
+      "email_evidence_note": "No exact public founder/business email found in the sources checked for this pass. Do not infer from a company email pattern.",
+      "email_currentness": "NOT_APPLICABLE"
+    },
+    {
+      "founder_id": "FR008",
+      "company_name": "Last9",
+      "company_domain": "last9.io",
+      "company_website": "https://last9.io",
+      "sector": "Observability / site reliability engineering",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Nishant Modak",
+      "founder_role": "Co-Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "professional_background",
+          "value": "Three-time founder with 18 years of leadership in software products focused on development and engineering teams",
+          "source_url": "https://last9.io/about-us/",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "observability",
+        "reliability_engineering",
+        "telemetry",
+        "developer_tools"
+      ],
+      "public_email": "nishant@last9.io",
+      "email_status": "PUBLICLY_POSTED_BY_FOUNDER",
+      "email_source_url": "https://www.linkedin.com/posts/modak_i-am-looking-to-chat-with-teamsindividuals-activity-7111081307853529089-CoSp",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://last9.io/about-us/"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": "FOUNDER_LINKEDIN_POST",
+      "email_evidence_note": "Nishant publicly invited direct email at this address in a LinkedIn post. Post is older; validate deliverability/current ownership before use.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR009",
+      "company_name": "Appsmith",
+      "company_domain": "appsmith.com",
+      "company_website": "https://www.appsmith.com",
+      "sector": "Open-source internal developer tools",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Abhishek Nayak",
+      "founder_role": "Co-Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "company_founder_identity",
+          "value": "Co-founded Appsmith with Arpit Mohan and Nikhil Nandagopal",
+          "source_url": "https://www.appsmith.com/team",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "developer_tools",
+        "open_source",
+        "internal_tools",
+        "full_stack_development"
+      ],
+      "public_email": "abhishek@appsmith.com",
+      "email_status": "PUBLICLY_LISTED_IN_FOUNDER_INTERVIEW_PROFILE",
+      "email_source_url": "https://podcasts.apple.com/in/podcast/243-lessons-learned-from-building-a-strong-team/id1384508634?i=1000600750028",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.appsmith.com/team",
+        "https://www.appsmith.com/about-us"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": "PODCAST_GUEST_CONTACT_PROFILE",
+      "email_evidence_note": "Podcast guest profile under Abhishek Nayak lists this email. Published 2023; currentness should be rechecked.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR010",
+      "company_name": "SuperOps",
+      "company_domain": "superops.com",
+      "company_website": "https://superops.com",
+      "sector": "IT management software / SaaS",
+      "funding_stage": "Series C",
+      "stage_source": "https://superops.com/press-room",
+      "founder_name": "Arvind Parthiban",
+      "founder_role": "Co-Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "professional_background",
+          "value": "Described by the company as a serial entrepreneur, marketer and operator",
+          "source_url": "https://superops.com/press-room",
+          "source_type": "COMPANY_PRIMARY"
+        },
+        {
+          "fact_type": "company_founder_identity",
+          "value": "Founded SuperOps in 2020 with Jayakumar Karumbasalam",
+          "source_url": "https://superops.com/press-room",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "saas",
+        "it_operations",
+        "endpoint_management",
+        "automation",
+        "ai_agents"
+      ],
+      "public_email": null,
+      "email_status": "NO_CONFIRMED_FOUNDER_EMAIL",
+      "email_source_url": null,
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://superops.com/press-room"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": null,
+      "email_evidence_note": "No founder-self-published email located in this pass. Crunchbase displays arvind@superops.ai as the company Contact Email; stored separately as a company contact below, not confirmed as the founder’s direct inbox.",
+      "company_contact_email": "arvind@superops.ai",
+      "company_contact_email_source_url": "https://www.crunchbase.com/organization/superops-ai",
+      "company_contact_email_status": "THIRD_PARTY_COMPANY_CONTACT_FIELD"
+    },
+    {
+      "founder_id": "FR011",
+      "company_name": "Sarvam AI",
+      "company_domain": "sarvam.ai",
+      "company_website": "https://www.sarvam.ai",
+      "sector": "Foundational AI / Indian-language AI",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Pratyush Kumar",
+      "founder_role": "Co-Founder",
+      "profile_facts": [
+        {
+          "fact_type": "professional_focus",
+          "value": "Led open-source AI efforts across Indian languages",
+          "source_url": "https://www.sarvam.ai/about-us",
+          "source_type": "COMPANY_PRIMARY"
+        },
+        {
+          "fact_type": "co_founder",
+          "value": "Co-founded Sarvam AI with Vivek Raghavan in August 2023",
+          "source_url": "https://www.sarvam.ai/about-us",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "foundational_ai",
+        "llms",
+        "indian_languages",
+        "speech_ai",
+        "open_source_ai"
+      ],
+      "public_email": "pratyush@sarvam.ai",
+      "email_status": "PUBLISHED_IN_GOVERNMENT_STARTUP_DIRECTORY",
+      "email_source_url": "https://www.ugc.gov.in/pdfnews/9774173_Bharat-Innovates-2026.pdf#page=143",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.sarvam.ai/about-us"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": "GOVERNMENT_DIRECTORY",
+      "email_evidence_note": "UGC-hosted Bharat Innovates 2026 directory lists Pratyush Kumar, Sarvam/AXONWISE, and this email. The contact row labels him Director; founder role is separately supported in the company/founder evidence.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR012",
+      "company_name": "Cashfree Payments",
+      "company_domain": "cashfree.com",
+      "company_website": "https://www.cashfree.com",
+      "sector": "Fintech / payment infrastructure",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Akash Sinha",
+      "founder_role": "CEO & Co-Founder",
+      "profile_facts": [
+        {
+          "fact_type": "co_founder",
+          "value": "Co-founded Cashfree Payments with Reeju Datta",
+          "source_url": "https://www.cashfree.com/about-us/",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "fintech",
+        "payments",
+        "payment_infrastructure",
+        "b2b_software"
+      ],
+      "public_email": "akash@cashfree.com",
+      "email_status": "THIRD_PARTY_DIRECTORY_LISTING_UNVERIFIED",
+      "email_source_url": "https://snapshot.one21.ai/organization/-cashfree-payments",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.cashfree.com/about-us/"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": "THIRD_PARTY_COMPANY_DIRECTORY",
+      "email_evidence_note": "One21 lists this address under Key People > Akash Sinha. It is not a company-primary or founder-owned source; treat as a research lead and verify independently before any use.",
+      "email_currentness": "UNVERIFIED",
+      "company_contact_email": "corporatecommunications@cashfree.com",
+      "company_contact_email_source_url": "https://snapshot.one21.ai/organization/-cashfree-payments",
+      "company_contact_email_status": "THIRD_PARTY_DIRECTORY_COMPANY_CONTACT"
+    },
+    {
+      "founder_id": "FR013",
+      "company_name": "Atlan",
+      "company_domain": "atlan.com",
+      "company_website": "https://atlan.com",
+      "sector": "Data collaboration / AI context layer",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Prukalpa Sankar",
+      "founder_role": "Co-Founder & Co-CEO",
+      "profile_facts": [
+        {
+          "fact_type": "previous_company_founded",
+          "value": "Co-founded SocialCops before Atlan",
+          "source_url": "https://prukalpa.com/",
+          "source_type": "FOUNDER_OWNED"
+        },
+        {
+          "fact_type": "professional_focus",
+          "value": "Building a context layer for data and AI",
+          "source_url": "https://prukalpa.com/",
+          "source_type": "FOUNDER_OWNED"
+        }
+      ],
+      "company_match_tags": [
+        "data_platforms",
+        "data_collaboration",
+        "ai_infrastructure",
+        "enterprise_software"
+      ],
+      "public_email": "p@atlan.com",
+      "email_status": "PUBLICLY_PUBLISHED_ON_FOUNDER_WEBSITE",
+      "email_source_url": "https://prukalpa.com/",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://prukalpa.com/"
+      ],
+      "review_status": "FOUNDER_SOURCE_VERIFIED",
+      "email_source_type": "FOUNDER_OWNED_WEBSITE",
+      "email_evidence_note": "Prukalpa Sankar’s current personal website identifies her as Atlan co-founder/co-CEO and publishes this email. Current website checked 2026-12-07.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR014",
+      "company_name": "Skyroot Aerospace",
+      "company_domain": "skyroot.in",
+      "company_website": "https://www.skyroot.in",
+      "sector": "Space-tech / launch vehicles",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Pawan Kumar Chandana",
+      "founder_role": "Co-Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "previous_employer",
+          "value": "ISRO / Vikram Sarabhai Space Centre (former scientist)",
+          "source_url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge#page=30",
+          "source_type": "GOVERNMENT_PROFILE"
+        },
+        {
+          "fact_type": "co_founder",
+          "value": "Co-founded Skyroot with Naga Bharath Daka",
+          "source_url": "https://www.skyroot.in/about-skyroot",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "space_technology",
+        "aerospace",
+        "engineering",
+        "launch_vehicles",
+        "deep_tech"
+      ],
+      "public_email": "pawan@skyroot.in",
+      "email_status": "PUBLISHED_IN_GOVERNMENT_INDUSTRY_DIRECTORY",
+      "email_source_url": "https://www.inspace.gov.in/sys_attachment.do?sys_id=48f6bc5087f8de50d66165350cbb353e&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge#page=76",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.skyroot.in/about-skyroot",
+        "https://www.inspace.gov.in/sys_attachment.do?sys_id=9edfb79487451250d66165350cbb3529&sysparm_viewer_id=792313e387e1b550de76a8660cbb357e&sysparm_viewer_table=kb_knowledge#page=30"
+      ],
+      "review_status": "PRIMARY_AND_GOVERNMENT_SOURCE_VERIFIED",
+      "email_source_type": "GOVERNMENT_INDUSTRY_DIRECTORY",
+      "email_evidence_note": "IN-SPACe / Department of Space publication identifies Pawan Kumar Chandana as Skyroot Co-Founder & CEO and prints this email.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR015",
+      "company_name": "Pixxel",
+      "company_domain": "pixxel.space",
+      "company_website": "https://www.pixxel.space",
+      "sector": "Space-tech / hyperspectral earth observation",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Awais Ahmed",
+      "founder_role": "Co-Founder",
+      "profile_facts": [
+        {
+          "fact_type": "company_founder_identity",
+          "value": "Co-founded Pixxel with Kshitij Khandelwal",
+          "source_url": "https://www.adityabirlaventures.com/portfolio/pixxel/",
+          "source_type": "INVESTOR_PRIMARY"
+        },
+        {
+          "fact_type": "company_product",
+          "value": "Hyperspectral Earth-imaging satellites and geospatial analytics",
+          "source_url": "https://radical.vc/portfolio/pixxel/",
+          "source_type": "INVESTOR_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "space_technology",
+        "satellites",
+        "earth_observation",
+        "geospatial_data",
+        "deep_tech"
+      ],
+      "public_email": null,
+      "email_status": "NOT_FOUND_IN_PUBLIC_SOURCES_AFTER_RESEARCH",
+      "email_source_url": null,
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.adityabirlaventures.com/portfolio/pixxel/",
+        "https://radical.vc/portfolio/pixxel/"
+      ],
+      "review_status": "INVESTOR_SOURCE_VERIFIED",
+      "email_source_type": null,
+      "email_evidence_note": "No exact public founder/business email found in the sources checked for this pass. Do not infer from a company email pattern.",
+      "email_currentness": "NOT_APPLICABLE"
+    },
+    {
+      "founder_id": "FR016",
+      "company_name": "Plum",
+      "company_domain": "plumhq.com",
+      "company_website": "https://www.plumhq.com",
+      "sector": "Health insurance / employee benefits",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Abhishek Poddar",
+      "founder_role": "Co-Founder & CEO",
+      "profile_facts": [
+        {
+          "fact_type": "co_founder",
+          "value": "Co-founded Plum with Saurabh Arora (Co-Founder & CTO)",
+          "source_url": "https://www.plumhq.com/about",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "insurtech",
+        "healthcare",
+        "employee_benefits",
+        "b2b_saas"
+      ],
+      "public_email": "abhishek@plumhq.com",
+      "email_status": "PUBLICLY_POSTED_BY_FOUNDER",
+      "email_source_url": "https://www.linkedin.com/posts/abhishek24_startup-fridays-abhishek-poddar-and-saurabh-activity-7217518771068973059-t5IQ",
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.plumhq.com/about"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "email_source_type": "FOUNDER_LINKEDIN_POST",
+      "email_evidence_note": "Abhishek Poddar invited people to email him at this address in a LinkedIn post. Post is older; validate currentness.",
+      "email_currentness": "RECHECK_BEFORE_OUTREACH"
+    },
+    {
+      "founder_id": "FR017",
+      "company_name": "Ditto Insurance",
+      "company_domain": "joinditto.in",
+      "company_website": "https://www.joinditto.in",
+      "sector": "Insurtech / insurance advisory",
+      "funding_stage": null,
+      "stage_source": null,
+      "founder_name": "Bhanu Harish Gurram",
+      "founder_role": "Co-Founder",
+      "profile_facts": [
+        {
+          "fact_type": "company_founder_identity",
+          "value": "One of four founders listed by Ditto: Bhanu Harish Gurram, Pawan Kumar Rai, Shrehith Karkera and Lokesh Gurram",
+          "source_url": "https://www.joinditto.in/about-us/",
+          "source_type": "COMPANY_PRIMARY"
+        }
+      ],
+      "company_match_tags": [
+        "insurtech",
+        "insurance",
+        "consumer_finance",
+        "customer_advisory"
+      ],
+      "public_email": null,
+      "email_status": "NOT_FOUND_IN_PUBLIC_SOURCES_AFTER_RESEARCH",
+      "email_source_url": null,
+      "send_allowed_for_assignment": false,
+      "identity_source_urls": [
+        "https://www.joinditto.in/about-us/"
+      ],
+      "review_status": "PRIMARY_SOURCE_VERIFIED",
+      "company_contact_email": "help@joinditto.in",
+      "company_contact_email_source_url": "https://joinditto.in/about-us/",
+      "company_contact_email_status": "OFFICIAL_COMPANY_SUPPORT",
+      "email_source_type": null,
+      "email_evidence_note": "No exact public founder/business email found in the sources checked for this pass. Do not infer from a company email pattern.",
+      "email_currentness": "NOT_APPLICABLE"
+    }
+  ],
+  "email_research_summary": {
+    "founders_with_publicly_published_named_business_email": 9,
+    "third_party_directory_email_leads_unverified": 1,
+    "no_confirmed_direct_founder_email_found": 7,
+    "company_inbox_or_company_contact_fields_stored_separately": 4,
+    "policy": "No inferred patterns. Public founder emails and company inboxes are separate. All send_allowed_for_assignment values remain false."
+  }
+}

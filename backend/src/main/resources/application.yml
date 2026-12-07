@@ -1,0 +1,51 @@
+spring:
+  application:
+    name: founderreach-api
+
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+
+  flyway:
+    enabled: true
+
+  mail:
+    host: ${MAIL_HOST:}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: ${MAIL_SMTP_AUTH:true}
+          starttls:
+            enable: ${MAIL_SMTP_STARTTLS:true}
+
+  config:
+    import:
+      - optional:file:./.env[.properties]
+      - optional:file:./backend/.env[.properties]
+
+app:
+  frontend-base-url: ${FRONTEND_BASE_URL:http://localhost:5173}
+  resume-storage-dir: ${RESUME_STORAGE_DIR:}
+  email:
+    batch-delay-ms: ${EMAIL_BATCH_DELAY_MS:${TEST_EMAIL_BATCH_DELAY_MS:1000}}
+    test-recipient: ${OUTREACH_TEST_RECIPIENT:}
+  resume:
+    skills: "${RESUME_SKILLS:Java,Python,JavaScript,TypeScript,C++,C#,Kotlin,Go,Ruby,PHP,Swift,Rust,Spring,Spring Boot,Hibernate,Maven,Gradle,JUnit,React,Angular,Vue.js,Node.js,Express.js,Django,Flask,FastAPI,.NET,HTML/CSS,Tailwind CSS,REST APIs,GraphQL,SQL,PostgreSQL,MySQL,MongoDB,Redis,Apache Kafka,AWS,Azure,Google Cloud,Docker,Kubernetes,Git,GitHub,CI/CD,Linux,Bash,Data analysis,Data visualization,Machine learning,Deep learning,Natural language processing,Statistics,Excel,Power BI,Tableau,Figma,UI/UX design,User research,Wireframing,Product management,Product strategy,Project management,Agile/Scrum,Market research,Financial analysis,Sales,Business development,Digital marketing,SEO,Content writing,Social media marketing,Operations,Communication,Presentation skills,Leadership,Problem solving}"
+
+server:
+  port: ${PORT:8080}
+  servlet:
+    session:
+      cookie:
+        http-only: true
+        secure: ${COOKIE_SECURE:false}
+        same-site: lax
