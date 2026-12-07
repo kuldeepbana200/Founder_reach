@@ -165,7 +165,8 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .auth-kicker { color: #668171; font-size: 12px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
 .auth-form-wrap h1 { margin: 8px 0 0; font-family: Georgia, "Times New Roman", serif; font-size: 44px; letter-spacing: -.035em; }
 .password-field { position: relative; }
-.password-field button { position: absolute; right: 8px; bottom: 7px; border: 0; background: transparent; padding: 8px; color: #46705a; font-size: 12px; font-weight: 800; }
+.password-field input { padding-right: 4.75rem; }
+.password-field button { position: absolute; top: 50%; right: 12px; z-index: 1; transform: translateY(-50%); border: 0; background: transparent; padding: 8px 4px; color: #46705a; font-size: 12px; font-weight: 800; line-height: 1; white-space: nowrap; }
 
 .app-page { background: #f4f6f1 !important; }
 .app-page > div { animation: page-enter 220ms ease-out; }
