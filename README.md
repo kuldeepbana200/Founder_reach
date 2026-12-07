@@ -119,3 +119,25 @@ mvn test
 - The Compose database password is intended only for local development. Use managed secrets and HTTPS for any deployed environment.
 - Email sending is disabled when `OUTREACH_TEST_RECIPIENT` is missing or invalid. Configure a test inbox you control; do not use a founder's address as the test recipient.
 - Resume files are stored by the backend for the authenticated account. Avoid using sensitive documents in shared or public environments.
+
+## Deploy to Railway
+
+The root `Dockerfile` builds the React app and packages it into Spring Boot's static resources; Railway runs the resulting single application service alongside a separate managed PostgreSQL service. The service listens on Railway's injected `PORT`, serves both the app and `/api/**` on the same domain, and uses `/api/health` for its health check.
+
+Create a PostgreSQL service, then configure the application service variables using Railway's private PostgreSQL references:
+
+```text
+DB_URL=jdbc:postgresql://${{Postgres.PGHOST}}:${{Postgres.PGPORT}}/${{Postgres.PGDATABASE}}
+DB_USERNAME=${{Postgres.PGUSER}}
+DB_PASSWORD=${{Postgres.PGPASSWORD}}
+COOKIE_SECURE=true
+FRONTEND_BASE_URL=https://<your-application-domain>
+RESUME_STORAGE_DIR=/data/resumes
+MAIL_HOST=<your-smtp-host>
+MAIL_PORT=587
+MAIL_USERNAME=<your-smtp-username>
+MAIL_PASSWORD=<your-smtp-password>
+OUTREACH_TEST_RECIPIENT=<an-inbox-you-control>
+```
+
+Replace `Postgres` with the actual Railway PostgreSQL service name. Attach a persistent volume to the application service at `/data`; the app creates `/data/resumes` on startup. Leave `OUTREACH_TEST_RECIPIENT` unset to keep email sending blocked. When set, delivery remains restricted to that test inbox, never founder addresses. Configure secrets in Railway, not in source files.

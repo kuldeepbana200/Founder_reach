@@ -1,0 +1,16 @@
+.git
+**/node_modules
+frontend/dist
+backend/target
+.env
+.env.*
+**/.env
+**/.env.*
+.idea
+**/.idea
+.vscode
+**/.vscode
+**/out
+**/build
+*.tmp
+*.log
