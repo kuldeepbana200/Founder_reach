@@ -192,6 +192,66 @@ function emailPublicationLabel(email: string | null | undefined, status: string 
   return email ? emailPublicationStatus(status) : 'Email not found';
 }
 
+const evidenceLabels: Record<string, string> = {
+  fact_type: 'Fact type',
+  fact_value: 'Evidence',
+  supporting_excerpt: 'Excerpt',
+  source_title: 'Source',
+  source_publisher: 'Publisher',
+  verification_status: 'Review status',
+  accessed_date: 'Checked',
+  review_notes: 'Review note',
+  notes: 'Notes',
+  evidence_note: 'Evidence note',
+  contact_type: 'Contact type',
+  discovery_source: 'Discovery source',
+  verification_method: 'Verification method',
+  email_evidence_note: 'Email evidence',
+  deliverability_status: 'Deliverability',
+  contact_review_flags: 'Review flags',
+  title: 'Source',
+  publisher: 'Publisher',
+  source_type: 'Source type',
+  source_identity_review_status: 'Identity source review',
+  source_review_status: 'Source review',
+  database_identity_status: 'Identity status',
+  profile_review_status: 'Profile review',
+  record_status: 'Record status',
+  verification_grade: 'Evidence grade',
+  founder_name: 'Founder',
+  founder_role: 'Founder role',
+  company_name: 'Company',
+};
+
+function evidenceDetails(note: string | null | undefined): Array<[string, string]> {
+  if (!note?.trim()) return [];
+  try {
+    const parsed: unknown = JSON.parse(note);
+    if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) return [['Evidence', note]];
+
+    return Object.entries(parsed as Record<string, unknown>)
+      .filter(([key, value]) => Object.prototype.hasOwnProperty.call(evidenceLabels, key)
+        && value !== null && value !== '')
+      .map(([key, value]) => {
+        const text = Array.isArray(value)
+          ? value.filter((item): item is string => typeof item === 'string').join(', ')
+          : typeof value === 'string' || typeof value === 'number' || typeof value === 'boolean'
+            ? String(value)
+            : '';
+        return [evidenceLabels[key], text] as [string, string];
+      })
+      .filter(([, value]) => Boolean(value))
+      .slice(0, 5);
+  } catch {
+    return [['Evidence', note]];
+  }
+}
+
+function sourceKindLabel(sourceKind: string) {
+  return sourceKind.replaceAll('_', ' ').toLowerCase()
+    .replace(/\b\w/g, (letter) => letter.toUpperCase());
+}
+
 const profileFactGroups = [
   { title: 'Education', factTypes: ['education'] },
   { title: 'Previous employers', factTypes: ['previous_employer'] },
@@ -228,15 +288,15 @@ function FounderProfileEvidence({ facts }: { facts: FounderProfileFact[] }) {
 
   return <section className="rounded-xl border border-[#e3e9e3] p-4">
     <h3 className="text-sm font-semibold">Founder profile evidence</h3>
-    <div className="mt-3 grid gap-3 sm:grid-cols-2">
+    <div className="mt-3 grid min-w-0 gap-3 sm:grid-cols-2">
       {profileFactGroups.map((group) => {
         const groupFacts = facts.filter((fact) => group.factTypes.includes(fact.factType));
-        return <div key={group.title}>
+        return <div key={group.title} className="min-w-0">
           <h4 className="text-xs font-semibold text-[#526158]">{group.title}</h4>
           {renderFacts(groupFacts)}
         </div>;
       })}
-      {extraFacts.length > 0 && <div>
+      {extraFacts.length > 0 && <div className="min-w-0">
         <h4 className="text-xs font-semibold text-[#526158]">Other sourced facts</h4>
         {renderFacts(extraFacts)}
       </div>}
@@ -712,7 +772,7 @@ export default function WorkspacePage({
   }
 
   async function deleteEmailDraft(target: EmailDraft) {
-    if (!window.confirm(`Delete the saved draft for ${target.founderName} at ${target.companyName}? Founder and outreach records will remain.`)) return;
+    if (!window.confirm(`Delete the saved draft for ${target.founderName} at ${target.companyName}? Founder, outreach, and email history records will remain.`)) return;
     setDeletingDraftIds((current) => new Set(current).add(target.id));
     setDraftError('');
     setBatchSendError('');
@@ -729,7 +789,7 @@ export default function WorkspacePage({
         savedDraftSnapshotRef.current = null;
       }
       if (openedDraftId === target.id) setOpenedDraftId('');
-      setNotice('Saved draft deleted. Founder and outreach records were preserved.');
+      setNotice('Saved draft deleted. Founder, outreach, and email history records were preserved.');
     } catch (deleteError) {
       const message = userErrorMessage(deleteError, 'The draft could not be deleted.');
       setDraftError(message);
@@ -1033,7 +1093,7 @@ export default function WorkspacePage({
               setTab('database');
             }} />)}</div>}
           </section> : <div className="mt-6 grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(380px,.95fr)]">
-            <section aria-label={tab === 'matches' ? 'Ranked matches' : 'Saved startup database'}>
+            <section aria-label={tab === 'matches' ? 'Ranked matches' : 'Saved startup database'} className="min-w-0">
               {tab === 'matches' && <p className="mb-4 text-xs leading-5 text-[#78857b]">Scores use supported industry and interest alignment (30), founder expertise (30), relevant experience (20), education (10), and known headquarters location (10). Preferred roles are not scored. Missing evidence earns no points; scores are not hiring probabilities.</p>}
               {loading ? <p className="py-10 text-center text-sm text-[#718077]">Loading {tab === 'matches' ? 'matches' : 'saved candidates'}…</p> : visibleRows.length === 0 ? <EmptyState title={tab === 'matches' ? 'No eligible curated founders available' : 'Your database is empty'} body={tab === 'matches' ? 'No shared curated founder currently passes the identity and source safety checks.' : 'Saved founder records and their evidence will appear here. Use Discover to review curated recommendations.'} action="Discover founders" onClick={onDiscover} /> : <div className="space-y-3">{visibleRows.map((candidate, index) => {
                 const match = tab === 'matches' ? candidate as FounderMatch : null;
@@ -1065,7 +1125,7 @@ export default function WorkspacePage({
               })}</div>}
             </section>
 
-            <section ref={founderDetailsRef} aria-label="Founder details" className="min-h-96 rounded-2xl border border-[#e0e7e0] bg-[#fbfcfa] p-5">
+            <section ref={founderDetailsRef} aria-label="Founder details" className="min-h-96 min-w-0 rounded-2xl border border-[#e0e7e0] bg-[#fbfcfa] p-5">
               {!selectedFounderId ? (
                 <div className="flex min-h-80 flex-col items-center justify-center text-center">
                   <span className="text-3xl">↗</span>
@@ -1315,7 +1375,7 @@ function FounderDetails({
   const founderProfileUrl = safeExternalUrl(candidate.founderProfileUrl);
   const founderEmailSourceUrl = safeExternalUrl(candidate.emailSource);
   const hasCompanyContact = candidate.contacts.some((contact) => contact.ownerType === 'COMPANY');
-  return <div className="space-y-5">
+  return <div className="min-w-0 space-y-5 [overflow-wrap:anywhere]">
     <div className="flex flex-wrap items-start justify-between gap-3">
       <div><p className="text-xs font-semibold uppercase tracking-wide text-[#46705a]">Founder profile</p><h2 className="mt-1 text-xl font-semibold">{candidate.founderName}</h2><p className="mt-1 text-sm text-[#5e6c63]">{candidate.founderRole || 'Founder'} at {candidate.companyName}</p></div>
       <span className={`rounded-full px-2.5 py-1 text-xs font-semibold ${candidate.recordStatus === 'VERIFIED' ? 'bg-[#e8f2e9] text-[#245d42]' : candidate.recordStatus === 'REJECTED' ? 'bg-red-100 text-red-800' : 'bg-[#fbf1da] text-[#80612a]'}`}>{statusName(candidate.recordStatus)}</span>
@@ -1366,7 +1426,9 @@ function FounderDetails({
         <p className="mt-1 text-xs text-[#647168]">{contact.ownerType === 'FOUNDER' ? 'Founder-specific professional email' : 'General company contact email'} · {emailPublicationStatus(contact.verificationStatus)}</p>
         {safeExternalUrl(contact.sourceUrl) && <a href={safeExternalUrl(contact.sourceUrl) ?? undefined} target="_blank" rel="noopener noreferrer" className="mt-1 block break-all text-xs text-[#276444] underline">{contact.sourceTitle || contact.sourceUrl}</a>}
         {contact.verificationMethod && <p className="mt-1 text-xs text-[#718077]">{contact.verificationMethod.replaceAll('_', ' ').toLowerCase()}</p>}
-        {contact.evidence && <p className="mt-1 text-xs leading-5 text-[#647168]">{contact.evidence}</p>}
+        {evidenceDetails(contact.evidence).map(([label, value]) => <p key={label} className="mt-1 text-xs leading-5 text-[#647168]">
+          <span className="font-medium">{label}:</span> {value}
+        </p>)}
       </li>)}</ul>}
       {!hasCompanyContact && <p className="mt-2 text-xs text-[#718077]">General company contact email: Email not found.</p>}
       <p className="mt-2 text-xs text-[#718077]">An MX/domain check does not verify that a specific mailbox exists.</p>
@@ -1375,10 +1437,38 @@ function FounderDetails({
       {companyWebsiteUrl && <a href={companyWebsiteUrl} target="_blank" rel="noopener noreferrer" className="underline">Company website ↗</a>}
       {founderProfileUrl && <a href={founderProfileUrl} target="_blank" rel="noopener noreferrer" className="underline">Founder profile ↗</a>}
     </div>
-    <div><h3 className="text-sm font-semibold">Sources and evidence</h3>{candidate.sources.length === 0 ? <p className="mt-2 text-sm text-[#718077]">No source records are attached yet.</p> : <ul className="mt-2 space-y-2">{candidate.sources.map((source) => {
-      const sourceUrl = safeExternalUrl(source.sourceUrl);
-      return <li key={source.id} className="rounded-xl border border-[#e3e9e3] bg-white p-3">{sourceUrl ? <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="break-all text-sm font-medium text-[#276444] underline">{source.sourceKind} source ↗</a> : <p className="text-sm font-medium">{source.sourceKind} source (unsafe URL hidden)</p>}<p className="mt-1 text-xs text-[#647168]">{source.evidenceNote || source.fieldName}</p></li>;
-    })}</ul>}</div>
+    <div className="min-w-0">
+      <h3 className="text-sm font-semibold">Sources and evidence</h3>
+      {candidate.sources.length === 0
+        ? <p className="mt-2 text-sm text-[#718077]">No source records are attached yet.</p>
+        : <details className="group mt-2 overflow-hidden rounded-xl border border-[#e3e9e3] bg-white">
+          <summary className="flex cursor-pointer list-none items-center justify-between gap-3 px-3 py-3 text-sm font-medium text-[#276444] hover:bg-[#f7faf7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-[#276444] [&::-webkit-details-marker]:hidden">
+            <span>View {candidate.sources.length} source {candidate.sources.length === 1 ? 'reference' : 'references'}</span>
+            <svg aria-hidden="true" viewBox="0 0 20 20" fill="none" className="h-4 w-4 shrink-0 transition-transform group-open:rotate-180">
+              <path d="m5 7.5 5 5 5-5" stroke="currentColor" strokeWidth="1.7" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </summary>
+          <ul className="max-h-96 divide-y divide-[#e3e9e3] overflow-y-auto border-t border-[#e3e9e3]">
+            {candidate.sources.map((source) => {
+              const sourceUrl = safeExternalUrl(source.sourceUrl);
+              const details = evidenceDetails(source.evidenceNote);
+              return <li key={source.id} className="min-w-0 p-3 [overflow-wrap:anywhere]">
+                {sourceUrl
+                  ? <a href={sourceUrl} target="_blank" rel="noopener noreferrer" className="break-all text-sm font-medium text-[#276444] underline">
+                    {sourceKindLabel(source.sourceKind)} source ↗
+                  </a>
+                  : <p className="text-sm font-medium">{sourceKindLabel(source.sourceKind)} source (unsafe URL hidden)</p>}
+                {details.length > 0
+                  ? <dl className="mt-2 space-y-2">{details.map(([label, value]) => <div key={label}>
+                    <dt className="text-[11px] font-semibold uppercase tracking-wide text-[#718077]">{label}</dt>
+                    <dd className="mt-0.5 whitespace-pre-wrap break-words text-xs leading-5 text-[#526158]">{value}</dd>
+                  </div>)}</dl>
+                  : <p className="mt-2 text-xs text-[#718077]">{source.fieldName.replaceAll('_', ' ')}</p>}
+              </li>;
+            })}
+          </ul>
+        </details>}
+    </div>
 
     {candidate.recordStatus === 'REJECTED' && <p className="rounded-xl bg-red-50 p-3 text-sm text-red-800">This lead was rejected during source review and is excluded from matching.</p>}
 

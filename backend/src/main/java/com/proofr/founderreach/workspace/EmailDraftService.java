@@ -648,24 +648,20 @@ public class EmailDraftService {
     public void delete(UUID draftId) {
         ProfileResponse profile = requireProfile();
         UUID userId = currentUserService.requireUser().getId();
-        EmailDraftResponse draft = getById(draftId, profile.id(), userId);
-        Integer historyCount = jdbc.queryForObject("""
-                SELECT count(*) FROM email_send_attempt
-                WHERE email_draft_id = ?
-                """, Integer.class, draftId);
-        if (Boolean.TRUE.equals(jdbc.queryForObject("""
-                SELECT d.test_sent_at IS NOT NULL
-                FROM email_draft d
-                WHERE d.id = ? AND d.deleted_at IS NULL
-                """, Boolean.class, draftId)) || historyCount != null && historyCount > 0) {
-            throw new ResponseStatusException(HttpStatus.CONFLICT,
-                    "Submitted or sent drafts cannot be deleted because their email history must be preserved.");
-        }
         int updated = jdbc.update("""
-                UPDATE email_draft
+                UPDATE email_draft d
                 SET deleted_at = now(), updated_at = now()
-                WHERE id = ? AND candidate_profile_id = ? AND deleted_at IS NULL
-                """, draftId, profile.id());
+                WHERE d.id = ? AND d.candidate_profile_id = ? AND d.deleted_at IS NULL
+                  AND EXISTS (
+                      SELECT 1 FROM candidate_profile cp
+                      WHERE cp.id = d.candidate_profile_id AND cp.user_id = ?
+                  )
+                  AND EXISTS (
+                      SELECT 1 FROM founder f JOIN startup s ON s.id = f.startup_id
+                      WHERE f.id = d.founder_id
+                        AND (s.owner_user_id = ? OR s.owner_user_id IS NULL)
+                  )
+                """, draftId, profile.id(), userId, userId);
         if (updated != 1) throw new ResponseStatusException(HttpStatus.NOT_FOUND, "Draft was not found.");
     }
 
