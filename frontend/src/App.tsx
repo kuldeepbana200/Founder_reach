@@ -301,6 +301,7 @@ function JourneyStory() {
 export default function App() {
   const [view, setView] = useState<View>('home');
   const [openFaqs, setOpenFaqs] = useState<number[]>([]);
+  const [mobileNavOpen, setMobileNavOpen] = useState(false);
   const [workspaceTab, setWorkspaceTab] = useState<WorkspaceTab>('matches');
   const [workspaceFounderId, setWorkspaceFounderId] = useState<string | null>(null);
   const [profile, setProfile] = useState<CandidateProfile | null>(null);
@@ -482,14 +483,49 @@ export default function App() {
 
   return (
     <main className="landing-page min-h-screen text-[#17231e]">
-      <header className="landing-nav"><div className="landing-container nav-inner">
-        <button className="brand-mark" type="button" onClick={() => setView('home')}><span className="brand-symbol">F</span><span>FounderReach</span></button>
-        <nav className="nav-links" aria-label="Primary navigation"><a href="#how-it-works">How it works</a><a href="#features">Features</a><a href="#about">About</a></nav>
-        <div className="nav-actions">
-          {currentUser ? <button className="button button-ghost" onClick={logout}>Log out</button> : <button className="button button-ghost" onClick={() => { setAuthMode('login'); setView('auth'); }}>Login</button>}
-          <button className="button button-primary" onClick={() => currentUser ? setView('profile') : (setAuthMode('signup'), setView('auth'))}>Explore founders</button>
+      <header className="landing-nav">
+        <div className="landing-container nav-inner">
+          <button className="brand-mark" type="button" onClick={() => setView('home')}>
+            <span className="brand-symbol">F</span><span>FounderReach</span>
+          </button>
+          <nav className="nav-links" aria-label="Primary navigation">
+            <a href="#how-it-works">How it works</a>
+            <a href="#features">Features</a>
+            <a href="#about">About</a>
+          </nav>
+          <div className="nav-actions">
+            {currentUser
+              ? <button className="button button-ghost" onClick={logout}>Log out</button>
+              : <button className="button button-ghost" onClick={() => { setAuthMode('login'); setView('auth'); }}>Login</button>}
+            <button className="button button-primary" onClick={() => currentUser ? setView('profile') : (setAuthMode('signup'), setView('auth'))}>Explore founders</button>
+            <button
+              className="mobile-menu-toggle"
+              type="button"
+              aria-label={mobileNavOpen ? 'Close navigation menu' : 'Open navigation menu'}
+              aria-expanded={mobileNavOpen}
+              aria-controls="mobile-navigation-menu"
+              onClick={() => setMobileNavOpen((open) => !open)}
+            >
+              <span /><span /><span />
+            </button>
+          </div>
         </div>
-      </div></header>
+        {mobileNavOpen && (
+          <div className="mobile-primary-navigation" id="mobile-navigation-menu">
+            <nav aria-label="Mobile primary navigation">
+              <a href="#how-it-works" onClick={() => setMobileNavOpen(false)}>How it works</a>
+              <a href="#features" onClick={() => setMobileNavOpen(false)}>Features</a>
+              <a href="#about" onClick={() => setMobileNavOpen(false)}>About</a>
+            </nav>
+            <div className="mobile-menu-actions">
+              {currentUser
+                ? <button className="button button-ghost" onClick={() => { setMobileNavOpen(false); void logout(); }}>Log out</button>
+                : <button className="button button-ghost" onClick={() => { setMobileNavOpen(false); setAuthMode('login'); setView('auth'); }}>Login</button>}
+              <button className="button button-primary" onClick={() => { setMobileNavOpen(false); currentUser ? setView('profile') : (setAuthMode('signup'), setView('auth')); }}>Explore founders</button>
+            </div>
+          </div>
+        )}
+      </header>
       <span className="nav-scroll-marker" aria-hidden="true"></span>
 
       <section className="hero-section"><div className="landing-container hero-grid">
